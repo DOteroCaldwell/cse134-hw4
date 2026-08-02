@@ -42,12 +42,15 @@ main h2 {
 }
 
 .families figure {
-  display: grid;
-  grid-template-columns: 1fr 4fr;
-  padding: var(--space-1);
+  padding: var(--space-2);
   border: var(--border);
   border-radius: var(--radius);
   background: var(--panel);
+}
+
+.families img {
+  display: block;
+  margin-block-end: var(--space-1);
 }
 
 .families img {

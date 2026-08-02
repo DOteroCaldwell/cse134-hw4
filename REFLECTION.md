@@ -25,6 +25,9 @@ instead of relative ones. Maybe, I could have used absolute links everywhere by 
 but that wasn't the direction I went and there would probably be no benefit outside of moving 
 pages around the site structure, which I don't want to be doing much more byhand anyways.
 
+UPDATE: The autograder was having issues with the way `404.html` was using absolute links, so I went back
+to relative. Netlify might be able to resolve this form me anyways (let's see).
+
 ## What would you want a tool to generate for you?
 
 A layout template and link manager. Ideally I could write/update the header, nav, and footer once 
