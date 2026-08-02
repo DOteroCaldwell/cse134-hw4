@@ -85,3 +85,9 @@ dialog ul {
 dialog li {
   margin-block-end: var(--space-1);
 }
+
+/* cue that the form button is not currently working (no JS) */
+form > button {
+  background-color: lightgray;
+  border: 1px solid black;
+}
