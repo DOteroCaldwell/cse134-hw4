@@ -1,0 +1,66 @@
+/* Shared look of header, nav, and footer. Placement (grid-area / flex
+   order) lives in each page's own layout file.
+   Also home to view-transition. */
+
+@layer chrome {
+  /* header: logo + name */
+  body > header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-3);
+    background: var(--panel);
+    border-block-end: var(--border);
+  }
+
+  body > header .logo {
+    width: 3rem;
+    height: 3rem;
+    flex: none;
+  }
+
+  body > header .site-name {
+    font-size: var(--text-l);
+    margin: 0;
+  }
+
+  body > nav {
+    padding: var(--space-1) var(--space-3);
+    background: var(--panel);
+    border-block-end: var(--border);
+  }
+
+  body > nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  body > nav a {
+    color: var(--ink);
+    padding-block: var(--space-1);
+    border-block-end: var(--underline-width) solid transparent;
+  }
+
+  body > footer {
+    padding: var(--space-2) var(--space-3);
+    background: var(--panel);
+    border-block-start: var(--border);
+    text-align: center;
+    font-size: var(--text-s);
+    color: var(--muted);
+  }
+
+  main p {
+    font-style: italic;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}

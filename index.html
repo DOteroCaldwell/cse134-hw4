@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The CSE Cheese Society</title>
+  <meta name="description" content="The CSE Cheese Society — a community of students, staff, and enthusiasts who taste, learn about, and discuss cheeses from around the world.">
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/site.css">
+  <link rel="stylesheet" href="styles/home.css">
+</head>
+<body>
+  <header>
+    <img class="logo" src="images/logo.svg" alt="">
+    <p class="site-name">The CSE Cheese Society</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="guide/index.html">Guide</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="join.html">Join</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Welcome to The CSE Cheese Society</h1>
+    <p>
+      We are a community of students, staff, and cheese enthusiasts who gather
+      to taste, learn about, and discuss cheeses from around the world. Whether
+      you are an experienced cheese connoisseur or simply cheese-curious, you
+      are welcome here.
+    </p>
+    <p>Explore our cheese guide, learn more about the Society, or join us at an upcoming tasting.</p>
+
+    <ul class="home-links">
+      <li><a href="guide/index.html">Read the Cheese Guide</a></li>
+      <li><a href="about.html">About the Society</a></li>
+      <li><a href="join.html">Join us</a></li>
+    </ul>
+
+    <p>
+      <button class="fact-button" type="button" commandfor="cheese-fact" command="toggle-popover">
+        Cheese Fact of the day
+      </button>
+    </p>
+
+    <dialog id="cheese-fact" popover>
+      <h2>Cheese Fact</h2>
+      <p>
+        Cheese is one of the world&rsquo;s oldest prepared foods, with evidence
+        of cheesemaking dating back thousands of years.
+      </p>
+      <button class="fact-button" type="button" commandfor="cheese-fact" command="hide-popover">
+        Close
+      </button>
+    </dialog>
+  </main>
+
+  <aside>
+    <h2>Cheese of the Month</h2>
+    <img class="month-cheese" src="images/cheese-blue.svg" alt="A wedge of blue cheese">
+    <p>
+      This month, we are celebrating blue cheese&mdash;bold, distinctive, and
+      full of character.
+    </p>
+    <p><a href="guide/blue.html">Learn More</a></p>
+  </aside>
+
+  <footer>
+    <p>Copyright 2026 <a href="index.html">The CSE Cheese Society</a>. Cheese responsibly.</p>
+  </footer>
+</body>
+</html>

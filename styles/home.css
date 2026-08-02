@@ -1,0 +1,102 @@
+/* Home page layout — built from demo 09 */
+
+body {
+  --nav-width: 11rem;
+  --aside-width: 15rem;
+
+  display: grid;
+  grid-template-areas:
+    "header header header"
+    "nav    main   aside"
+    "footer footer footer";
+  grid-template-columns: var(--nav-width) 1fr var(--aside-width);
+  grid-template-rows: auto auto 1fr auto;
+  min-height: 100svh;
+}
+
+body > header { grid-area: header; }
+body > nav    { grid-area: nav; border-inline-end: var(--border); }
+body > main   { grid-area: main; padding: var(--space-3); }
+body > aside  { grid-area: aside; }
+body > footer { grid-area: footer; }
+
+body > nav ul {
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+body > aside {
+  padding: var(--space-3) var(--space-2);
+  background: var(--panel);
+  border-inline-start: var(--border);
+}
+
+body > aside h2 {
+  font-size: var(--text-m);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.month-cheese {
+  width: 6rem;
+  height: auto;
+  margin-block-end: var(--space-1);
+}
+
+main > p {
+  max-width: var(--measure);
+}
+
+/* Cheese Fact popover stuff 
+.fact-button {
+  font-size: var(--text-m);
+  cursor: pointer;
+  margin: var(--space-3) 0;
+  padding: var(--space-1) var(--space-2);
+  color: var(--paper);
+  background: var(--accent);
+  border: none;
+}*/
+
+#cheese-fact {
+  max-width: 30ch;
+  margin: auto;
+  padding: var(--space-3);
+  color: var(--ink);
+  background: var(--paper);
+  border: var(--rule);
+  border-radius: var(--radius);
+}
+
+#cheese-fact::backdrop {
+  background: rgb(75 42 0 / 0.4);
+}
+
+/* narrow screens collapse to one column */
+@media (max-width: 45rem) {
+  body {
+    grid-template-areas:
+      "header"
+      "nav"
+      "main"
+      "aside"
+      "footer";
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto auto;
+  }
+
+  body > nav {
+    border-inline-end: none;
+  }
+
+  body > nav ul {
+    flex-direction: row;
+    gap: var(--space-3);
+  }
+
+  body > aside {
+    border-inline-start: none;
+    border-block-start: var(--border);
+  }
+}

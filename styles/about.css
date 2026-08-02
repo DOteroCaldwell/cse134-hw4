@@ -1,0 +1,74 @@
+/* About page layout — built from demo 02 (float). */
+
+main {
+  max-width: var(--measure);
+  margin-inline: auto;
+  padding: var(--space-3);
+}
+
+.history figure {
+  float: left;
+  width: 12rem;
+  margin: 0 var(--space-3) var(--space-2) 0;
+  padding: var(--space-2);
+  border: var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.history figure img {
+  width: 100%;
+  height: auto;
+}
+
+/* clear the float so the board section starts on its own line */
+.board {
+  -clear: both;
+  -margin-block-start: var(--space-3);
+}
+
+.board h2 {
+  padding-block-end: var(--space-1);
+  -border-block-end: var(--border);
+}
+
+.board details {
+  margin: var(--space-2);
+  -padding: var(--space-1);
+  -border: var(--border);
+  -background: var(--panel);
+}
+
+.board summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.board p {
+  font: var(--text-m) normal;
+  border: var(--border);
+  margin: var(--space-1);
+  padding: var(--space-2);
+}
+
+.board details[open] summary {
+  margin-block-end: var(--space-1);
+}
+
+.meetings {
+  margin-block-start: var(--space-3);
+  padding: var(--space-2);
+  background: var(--highlight);
+
+  & p{
+    font-style: normal;
+  }
+}
+
+@media (max-width: 30rem) {
+  .history figure {
+    float: none;
+    width: auto;
+    margin-inline-end: 0;
+  }
+}

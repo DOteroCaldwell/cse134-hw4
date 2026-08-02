@@ -1,0 +1,28 @@
+/* 404 page layout — built from demo 05 (flex centering). */
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+body > main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  text-align: center;
+}
+
+.sad-cheese {
+  width: 10rem;
+  max-width: 60%;
+  height: auto;
+}
+
+body > main p {
+  max-width: 40ch;
+}

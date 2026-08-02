@@ -1,0 +1,74 @@
+/* Guide index layout — built from demo 01 (normal flow). */
+
+main {
+  max-width: var(--measure);
+  margin-inline: auto;
+  padding: var(--space-3);
+}
+
+.guide-intro {
+  font-size: var(--text-l);
+}
+
+main h2 {
+  margin-block-start: var(--space-3);
+  padding-block-end: var(--space-1);
+  border-block-end: var(--border);
+}
+
+[lang="la"] {
+  font-style: normal;
+}
+
+.warning {
+  padding: var(--space-2);
+  background: var(--highlight);
+  border: 3px solid var(--accent);
+  font-weight: bold;
+  font-style: normal;
+}
+
+.families {
+  padding: 0 0 var(--space-1);
+  list-style: none;
+}
+
+.families li {
+  margin-block: var(--space-2);
+}
+
+.families a {
+  text-decoration: none;
+}
+
+.families figure {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  padding: var(--space-1);
+  border: var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.families img {
+  width: 6rem;
+  height: auto;
+}
+
+.families figcaption {
+  color: var(--ink);
+  font-size: var(--text-m);
+}
+
+.families h3 {
+  margin-block: var(--space-1);
+}
+
+.families a:hover figure {
+  background: var(--highlight);
+}
+
+.vt-fresh { view-transition-name: cheese-fresh; }
+.vt-soft  { view-transition-name: cheese-soft; }
+.vt-blue  { view-transition-name: cheese-blue; }
+.vt-hard  { view-transition-name: cheese-hard; }

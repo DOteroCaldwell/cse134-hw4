@@ -1,0 +1,33 @@
+/* Design tokens only, no page layout */
+:root {
+  --ink: #4b2a00;          /* headings + body text */
+  --paper: #fbf8f1;        /* page background */
+  --panel: #f3ecdd;        /* raised chrome: header, nav, aside, cards */
+  --accent: #a5783b;       /* rules, links, borders */
+  --highlight: palegoldenrod;
+  --muted: #6f5330;
+
+  /* space */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 2rem;
+  --space-4: 4rem;
+
+  /* border */
+  --border-style: solid;
+  --border-width: 1px;
+  --rule-width: 4px;
+  --border: var(--border-width) var(--border-style) var(--accent);
+  --rule: var(--rule-width) var(--border-style) var(--accent);
+
+  /* type */
+  --font-body: "Baskerville PT", Georgia, "Times New Roman", serif;
+  --font-heading: "Baskerville PT", Georgia, "Times New Roman", serif;
+  --text-s: 0.875rem;
+  --text-m: 1rem;
+  --text-l: 1.5rem;
+  --text-xl: 2.25rem;
+
+  /* line length */
+  --measure: 60ch;
+}

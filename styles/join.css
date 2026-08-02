@@ -1,0 +1,87 @@
+/* Join page layout — built from demo 06 (flex page scaffold) */
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+body > main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3);
+}
+
+.card {
+  width: 100%;
+  max-width: 32rem;
+  padding: var(--space-3);
+  background: var(--panel);
+  border: var(--border);
+  border-block-start: var(--rule);
+  border-radius: var(--radius);
+}
+
+.card form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.card label {
+  display: block;
+  font-weight: bold;
+  margin-block-end: var(--space-1);
+}
+
+.card input[type="text"],
+.card input[type="email"],
+.card select {
+  width: 100%;
+  padding: var(--space-1);
+  font: inherit;
+  border: var(--border);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+.card fieldset {
+  border: var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-2);
+}
+
+.card fieldset label {
+  font-weight: normal;
+  display: inline;
+}
+
+.card fieldset div {
+  margin-block-end: var(--space-1);
+}
+
+dialog {
+  max-width: 32rem;
+  margin: auto;
+  padding: var(--space-3);
+  color: var(--ink);
+  background: var(--paper);
+  border: var(--rule);
+  border-radius: var(--radius);
+}
+
+dialog::backdrop {
+  background: rgb(75 42 0 / 0.4);
+}
+
+dialog ul {
+  padding-inline-start: var(--space-3);
+}
+
+dialog li {
+  margin-block-end: var(--space-1);
+}
